@@ -12,15 +12,5 @@
                 </arguments>
             </block>
         </referenceContainer>
-        <referenceBlock name="head.additional">
-            <block
-                   name="prev_and_next_pages_links"
-                   template="MageSuite_ElasticsuiteAjaxifier::link.phtml"
-            >
-                <arguments>
-                    <argument xsi:type="object" name="view_model">MageSuite\ElasticsuiteAjaxifier\ViewModel\Link</argument>
-                </arguments>
-            </block>
-        </referenceBlock>
     </body>
 </page>
